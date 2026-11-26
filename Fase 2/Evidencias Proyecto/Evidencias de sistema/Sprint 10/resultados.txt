@@ -1,0 +1,17 @@
+Sprint 10 · recorrido en el navegador (16-11-2026)
+
+OK    E4.01 la caja se abre con $20.000 de monto inicial
+OK    Defecto 2: con nombres largos el diálogo de cobro cabe en 390 px ({'derecha': 374, 'ancho': 390, 'scroll': 356, 'cliente': 356, 'masAncho': 357})
+OK    E1.01-E1.02 al cerrar se descarga comprobante-000001.pdf, con el aviso no tributario
+OK    E4.02-E4.03 esperado = 20.000 + 15.000 en efectivo − 5.000 de retiro (el débito no cuadra)
+OK    E4.04-E4.05 al contar $28.000 se ve la diferencia (−$2.000) y sin nota no deja cerrar
+OK    E4.04 la caja cerrada muestra la diferencia y la nota
+OK    E2.01 la plantilla «Color y tratamientos» carga sus campos en «Salón»
+OK    E2.03 un campo numérico rechaza «media hora»
+OK    E2.02-E2.05 la observación queda con sus campos y la próxima visita
+OK    E2.06 John aparece atrasado y Camila esta semana
+OK    F11 la lista muestra 1–50 de 64
+OK    Defecto 1: Miguel solo ve sus propias horas al agendar (no las de Juanita ni Josefina)
+OK    Defecto 3: la cuenta sin rol ve «Sin acceso», el enlace a la página y «Cerrar sesión»
+
+13 de 13 comprobaciones OK
