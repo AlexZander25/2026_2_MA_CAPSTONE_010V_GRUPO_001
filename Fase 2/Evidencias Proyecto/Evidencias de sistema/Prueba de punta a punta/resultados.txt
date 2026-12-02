@@ -1,0 +1,15 @@
+Prueba de una reserva de punta a punta · salontech.cl, con el abono en Webpay Plus (ambiente de integración)
+
+1 de diciembre de 2026
+OK    Reserva c8c590b3-4181-4aee-b6f7-3e6eb23d05c9: Matización sola con Juanita, miércoles 2 de diciembre a las 15:30, valor $20.000 (clienta de prueba)
+OK    Abono de $10.000 aprobado en Webpay Plus (integración): orden de compra steec9f94c6e14ffd6a98ee74b, código de autorización 1415, débito **** 7763, a las 21:38
+OK    Correo de confirmación enviado a las 21:40 desde reservas@salontech.cl («Tu hora en Salón Karla Castro Castro está confirmada: miércoles 2 de diciembre, 15:30»), registrado en Correos del panel
+
+2 de diciembre de 2026, día de la cita (el sistema solo cierra una atención ese día, RN-013, a cualquier hora: se hizo a las 00:30)
+OK    Caja del día abierta a las 00:29 con $0
+OK    Cobro: total $20.000, abono de Webpay descontado (−$10.000) y saldo de $10.000 en efectivo a las 00:30; la cita quedó completada y pagada
+OK    Comprobante N° 000004, emitido a las 00:30; el PDF trae el servicio, el total y los dos pagos (abono en línea y efectivo)
+OK    Caja cerrada a las 00:31: efectivo esperado $10.000, contado $10.000, diferencia $0
+
+Capturas: 01_hora_elegida.png, 02_datos_y_abono.png, 03_reserva_confirmada.png, 04_cobro.png, 05_atencion_pagada.png, 06_caja_cerrada.png
+Comprobante: 05_comprobante_000004.pdf
